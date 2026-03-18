@@ -1,0 +1,130 @@
+2026-03-14 06:53:24,056 - INFO - ETL selesai
+2026-03-18 05:17:25,619 - INFO - Pipeline dimulai
+2026-03-18 05:17:25,619 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_01.csv
+2026-03-18 05:17:25,642 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_02.csv
+2026-03-18 05:17:25,648 - INFO - Jumlah data awal: 6
+2026-03-18 05:17:25,665 - INFO - Jumlah data setelah cleaning: 6
+2026-03-18 05:17:25,665 - INFO - File output berhasil dibuat
+2026-03-18 05:17:25,674 - INFO - File dipindah ke archive: data_penjualan_2024_01.csv
+2026-03-18 05:17:25,674 - INFO - File dipindah ke archive: data_penjualan_2024_02.csv
+2026-03-18 05:17:25,675 - INFO - Pipeline selesai
+2026-03-18 05:18:43,896 - INFO - Pipeline dimulai
+2026-03-18 05:18:43,899 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:19:43,946 - INFO - Pipeline dimulai
+2026-03-18 05:19:43,946 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:20:43,982 - INFO - Pipeline dimulai
+2026-03-18 05:20:43,982 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:22:33 - INFO - Pipeline dimulai
+2026-03-18 05:22:33 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:24:06 - INFO - Pipeline dimulai
+2026-03-18 05:24:06 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_01.csv
+2026-03-18 05:24:06 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_02.csv
+2026-03-18 05:24:06 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_03.csv
+2026-03-18 05:24:06 - INFO - Jumlah data awal: 9
+2026-03-18 05:24:06 - INFO - Jumlah data setelah cleaning: 9
+2026-03-18 05:24:06 - INFO - File output berhasil dibuat
+2026-03-18 05:24:06 - INFO - File dipindah ke archive: data_penjualan_2024_01.csv
+2026-03-18 05:24:06 - INFO - File dipindah ke archive: data_penjualan_2024_02.csv
+2026-03-18 05:24:06 - INFO - File dipindah ke archive: data_penjualan_2024_03.csv
+2026-03-18 05:24:06 - INFO - Pipeline selesai
+2026-03-18 05:25:14 - INFO - Pipeline dimulai
+2026-03-18 05:25:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:26:14 - INFO - Pipeline dimulai
+2026-03-18 05:26:14 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_01.csv
+2026-03-18 05:26:14 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_02.csv
+2026-03-18 05:26:14 - INFO - Membaca file: C:/Blackgate/Blackgate_Automation_ETL_Pipeline/data\data_penjualan_2024_03.csv
+2026-03-18 05:26:14 - INFO - Jumlah data awal: 9
+2026-03-18 05:26:14 - INFO - Jumlah data setelah cleaning: 9
+2026-03-18 05:26:14 - INFO - File output berhasil dibuat
+2026-03-18 05:26:14 - INFO - File dipindah ke archive: data_penjualan_2024_01.csv
+2026-03-18 05:26:14 - INFO - File dipindah ke archive: data_penjualan_2024_02.csv
+2026-03-18 05:26:14 - INFO - File dipindah ke archive: data_penjualan_2024_03.csv
+2026-03-18 05:26:14 - INFO - Pipeline selesai
+2026-03-18 05:27:14 - INFO - Pipeline dimulai
+2026-03-18 05:27:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:28:14 - INFO - Pipeline dimulai
+2026-03-18 05:28:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:29:14 - INFO - Pipeline dimulai
+2026-03-18 05:29:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:30:14 - INFO - Pipeline dimulai
+2026-03-18 05:30:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:31:14 - INFO - Pipeline dimulai
+2026-03-18 05:31:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:32:14 - INFO - Pipeline dimulai
+2026-03-18 05:32:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:33:14 - INFO - Pipeline dimulai
+2026-03-18 05:33:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:34:14 - INFO - Pipeline dimulai
+2026-03-18 05:34:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:35:14 - INFO - Pipeline dimulai
+2026-03-18 05:35:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:36:14 - INFO - Pipeline dimulai
+2026-03-18 05:36:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:37:14 - INFO - Pipeline dimulai
+2026-03-18 05:37:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:38:14 - INFO - Pipeline dimulai
+2026-03-18 05:38:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:39:14 - INFO - Pipeline dimulai
+2026-03-18 05:39:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:40:14 - INFO - Pipeline dimulai
+2026-03-18 05:40:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:41:14 - INFO - Pipeline dimulai
+2026-03-18 05:41:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:42:14 - INFO - Pipeline dimulai
+2026-03-18 05:42:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:43:14 - INFO - Pipeline dimulai
+2026-03-18 05:43:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:44:14 - INFO - Pipeline dimulai
+2026-03-18 05:44:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:45:14 - INFO - Pipeline dimulai
+2026-03-18 05:45:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:46:14 - INFO - Pipeline dimulai
+2026-03-18 05:46:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:47:14 - INFO - Pipeline dimulai
+2026-03-18 05:47:14 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:48:15 - INFO - Pipeline dimulai
+2026-03-18 05:48:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:49:15 - INFO - Pipeline dimulai
+2026-03-18 05:49:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:50:15 - INFO - Pipeline dimulai
+2026-03-18 05:50:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:51:15 - INFO - Pipeline dimulai
+2026-03-18 05:51:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:52:15 - INFO - Pipeline dimulai
+2026-03-18 05:52:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:53:15 - INFO - Pipeline dimulai
+2026-03-18 05:53:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:54:15 - INFO - Pipeline dimulai
+2026-03-18 05:54:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:55:15 - INFO - Pipeline dimulai
+2026-03-18 05:55:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:56:15 - INFO - Pipeline dimulai
+2026-03-18 05:56:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:57:15 - INFO - Pipeline dimulai
+2026-03-18 05:57:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:58:15 - INFO - Pipeline dimulai
+2026-03-18 05:58:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 05:59:15 - INFO - Pipeline dimulai
+2026-03-18 05:59:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:00:15 - INFO - Pipeline dimulai
+2026-03-18 06:00:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:01:15 - INFO - Pipeline dimulai
+2026-03-18 06:01:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:02:15 - INFO - Pipeline dimulai
+2026-03-18 06:02:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:03:15 - INFO - Pipeline dimulai
+2026-03-18 06:03:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:04:15 - INFO - Pipeline dimulai
+2026-03-18 06:04:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:05:15 - INFO - Pipeline dimulai
+2026-03-18 06:05:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 06:06:15 - INFO - Pipeline dimulai
+2026-03-18 06:06:15 - WARNING - Tidak ada file ditemukan
+2026-03-18 09:06:54 - INFO - Pipeline dimulai
+2026-03-18 09:06:54 - WARNING - Tidak ada file ditemukan
+2026-03-19 00:54:16 - INFO - Pipeline dimulai
+2026-03-19 00:54:16 - WARNING - Tidak ada file ditemukan
+2026-03-19 00:55:58 - INFO - Pipeline dimulai
+2026-03-19 00:55:58 - WARNING - Tidak ada file ditemukan
+2026-03-19 00:56:59 - INFO - Pipeline dimulai
+2026-03-19 00:56:59 - WARNING - Tidak ada file ditemukan
